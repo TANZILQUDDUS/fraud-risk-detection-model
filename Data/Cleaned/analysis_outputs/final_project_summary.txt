@@ -1,0 +1,35 @@
+Fraud Risk Detection Model - Final Summary
+==================================================
+
+Total transactions analyzed: 50,000
+Fraudulent transactions: 3,576
+Fraud rate: 7.15%
+
+Default Model Metrics
+--------------------------------------------------
+accuracy: 92.79%
+precision: 49.53%
+recall: 41.05%
+f1_score: 44.89%
+
+Threshold Tuning Results
+--------------------------------------------------
+Threshold 0.20: Precision 26.60%, Recall 71.14%, F1 38.72%
+Threshold 0.25: Precision 31.01%, Recall 66.55%, F1 42.30%
+Threshold 0.30: Precision 34.14%, Recall 60.29%, F1 43.59%
+Threshold 0.35: Precision 38.11%, Recall 55.37%, F1 45.14%
+Threshold 0.40: Precision 42.59%, Recall 51.79%, F1 46.74%
+Threshold 0.45: Precision 45.14%, Recall 46.20%, F1 45.66%
+Threshold 0.50: Precision 48.57%, Recall 41.83%, F1 44.95%
+
+Most Important Model Features
+--------------------------------------------------
+transaction_amount: 0.4494
+distance_from_home_km: 0.1411
+merchant_risk_score: 0.1309
+customer_age_days: 0.1104
+transaction_hour: 0.0793
+
+Business Interpretation
+--------------------------------------------------
+The model shows that fraud detection requires balancing precision and recall. Using the default threshold produces fewer false positives, but misses more fraudulent transactions. Lowering the threshold to 0.30 increases fraud recall, meaning the model catches more high-risk transactions, but also creates more false alerts. In a financial services setting, this tradeoff may be acceptable when the cost of missing fraud is higher than the cost of reviewing extra flagged transactions.

@@ -1,0 +1,9 @@
+feature,importance
+transaction_amount,0.44939244108496085
+distance_from_home_km,0.14114450864476957
+merchant_risk_score,0.13088227558496196
+customer_age_days,0.11039896193540238
+transaction_hour,0.07931364040810704
+num_transactions_last_24h,0.04985433996657661
+is_foreign_transaction,0.02043436002363725
+is_online_transaction,0.018579472351584348

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Large generated data
+Data/Raw/
+Data/Cleaned/transactions_cleaned.csv
